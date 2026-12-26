@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hola, soy Andreilis Rodríguez Espinal (`@aresrodriguez`)
 
-<!--
-**aresrodriguez/aresrodriguez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Software (UAPA)** con enfoque práctico en **Ciberseguridad (Blue Team / Detección, Hardening y Auditoría de Red)** y formación práctica en el Programa Profesional en Ciberseguridad (UNIR).
 
-Here are some ideas to get you started:
+- 🎯 Roles objetivo: Junior SOC Analyst · IT Systems Administrator · Pentesting Junior
+- 🛡️ Áreas: pfSense, Linux Hardening, Análisis de Tráfico, Forense Windows, Contenedores
+- 🧪 Entornos: Kali Linux, Ubuntu Server/Desktop, Linux Mint, VirtualBox, VMware, Docker
+- 📜 Certificaciones en ruta: Google Cybersecurity · Linux Essentials · Security+ · Network+ · CCNA · eJPT · CSA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Repositorios en construcción
+- `pfsense-lab-hardening` — Segmentación VLAN, reglas firewall y telemetría.
+- `linux-baseline-audits` — Endurecimiento y reportes comparativos con Lynis.
+- `docker-security-notes` — Configuración segura de contenedores y redes internas.
+- `windows-prefetch-forensics` — Flujo de revisión con EZTools y notas de triaje.
+
+## Contacto
+- Correo: andreilisrodriguez6@gmail.com
